@@ -1,4 +1,4 @@
-# Spring Boot Rate Limiter Demo
+# Rate Limiter 
 
 A self-contained Spring Boot project implementing **5 rate limiting
 algorithms** from scratch (no external rate-limiting library), selectable
